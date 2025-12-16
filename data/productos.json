@@ -1,0 +1,6 @@
+[
+    {"id": "viper", "nombre":"LTD Viper 1000", "descrip": "Guitarra de 6 cuerdas escala 24.75", "precio": 1200, "img": "img/VIPER-1000.webp"},
+    {"id": "rg", "nombre":"Ibanez RGDMS8", "descrip": "Guitarra de 8 cuerdas multiescala", "precio": 1200, "img": "img/RGDMS8.png"},
+    {"id": "sx", "nombre":"SX SST57", "descrip": "Guitarra de 6 cuerdas escala 25.5", "precio": 1200, "img": "img/SXsst57.png"},
+    {"id": "frankenstrat", "nombre":"EVH Frankenstrat", "descrip": "Guitarra de 6 cuerdas escala 25.5", "precio": 1200, "img": "img/frankenstrat.png"}
+]

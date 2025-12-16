@@ -1,0 +1,219 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+html {
+    /*1 rem = 10px*/
+    font-size: 62.5%;
+}
+
+body {
+    font-family: Titillium Web, sans-serif;
+    line-height: 1.5;
+    font-size: 1.6rem;
+    background: linear-gradient(rgb(255, 241, 215), 93%, black);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: black;
+    
+    height: 100vh;
+}
+
+h2 {
+    font-family: BBH Sans Hegarty;
+    text-transform: uppercase; /*convierte a mayuscula*/
+    
+}
+
+header {
+    background-color: #cc813b;
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(#cc813b, 80%, #96561b);
+    height: 20rem;
+    
+}
+
+.header-text {
+    margin-top: 1rem;
+}
+
+.imagen-logo {
+    height: 15rem;
+    margin: 2.5rem 2rem 2.5rem 2rem;
+    border-radius: 0.5rem;
+}
+
+.logo , .header-nav ul li {
+    text-decoration: none;
+    display: inline-block;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+}
+
+li {
+    border: black solid 0.5rem;
+    border-radius: 1rem;
+    width: fit-content;
+    margin: 0.7rem;
+    margin-top: 1.5rem;
+    background-color: white;
+    font-weight: bold;
+}
+
+li :hover {
+    color: white;
+    background-color: black;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+main {
+    width: 87%;
+    margin: auto;
+    justify-content: center;
+    padding: 4rem;
+}
+
+
+
+.cat {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    border: solid black;
+    width: 46rem;
+    height: 32rem;
+    display: flex;
+    background: whitesmoke;
+    flex-direction: column;
+    padding: 1rem;
+    margin: 1rem;
+    overflow: hidden;
+}
+
+.imagen-card {
+    height: 16.05rem;
+    margin-top: 1rem;
+    margin-bottom: 1.8rem;
+    filter: drop-shadow(0.7rem 1rem 1rem);
+    
+}
+
+.btn {
+    background-color: #3dbd4e;
+    color:black;
+    font-family: BBH Sans Hegarty;
+    border-radius: 2rem;
+    border-width: 0.45rem;
+    padding: 0.6rem;
+    margin: 0.5rem 0 0.5rem 0;
+    width: 9rem;
+}
+
+footer {
+    background: linear-gradient(black, 67%, rgb(46, 46, 46));
+    width: 80%;
+    margin: 0 auto auto auto;
+    color: white;
+    border-radius: 1rem;
+    padding: 1rem;
+    text-align: center;
+}
+
+/*
+
+
+CONTACTO
+
+
+*/
+
+.form-contacto {
+    border: 0.5rem;
+    background: linear-gradient(90deg, white, 67%, rgb(0, 0, 0)); 
+    filter: drop-shadow(0.7rem 1rem 1rem);
+    padding: 2rem;
+    width: 38rem;
+    margin: auto;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    margin: 1rem;
+    width: 202%;
+    max-width: 30rem;
+}
+
+/*
+
+
+MEDIA
+
+
+*/
+
+
+@media (max-width: 768px) {
+    
+    header {
+        flex-direction: column;
+        height: 40rem;
+    }
+
+    .imagen-logo {
+        margin: 2.5rem 0 0 2rem;
+    }
+
+    .header-text {
+        margin-left: 2.5rem;
+    }
+
+   .cat {
+        flex-direction: column;
+   }
+
+   .logo {
+        align-self: center;
+   }
+
+
+}
+
+/*
+
+
+CARRITO
+
+
+*/
+
+.contenedor-carrito {
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
